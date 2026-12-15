@@ -8,7 +8,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     env:
-      ITCHIO_USERNAME: Anotida1
+      ITCHIO_USERNAME: tmeansquid
       ITCHIO_GAME: your_game_ame_here
 
     steps:
